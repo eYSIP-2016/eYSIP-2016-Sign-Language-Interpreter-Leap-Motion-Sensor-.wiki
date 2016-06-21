@@ -1,5 +1,5 @@
-https://github.com/rwaldron/johnny-five
-https://github.com/emutex/wiring-x86
-https://github.com/intel-iot-devkit/mraa
-http://depts.washington.edu/aimgroup/proj/dollar/
-https://github.com/roboleary/LeapTrainer.js
+https://github.com/rwaldron/johnny-five<br>
+https://github.com/emutex/wiring-x86<br>
+https://github.com/intel-iot-devkit/mraa<br>
+http://depts.washington.edu/aimgroup/proj/dollar/<br>
+https://github.com/roboleary/LeapTrainer.js<br>
